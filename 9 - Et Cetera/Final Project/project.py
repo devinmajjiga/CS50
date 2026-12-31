@@ -317,8 +317,7 @@ def execute_choice_4(cash: Account):
                                 break
                     elif answer == "Diamond":
                         print("Upgrading to Diamond costs $1,000")
-                        yes_or_no == input("Please confirm your choice to upgrade(yes or no). ")
-                        if yes_or_no.lower() == "yes":
+                        if input("Please confirm your choice to upgrade(yes or no). ").lower() == "yes":
                             if cash.balance >= 1000:
                                 cash.withdraw(1000)
                                 cash.capacity = LEVELS[answer]
